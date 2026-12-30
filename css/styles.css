@@ -229,6 +229,7 @@ html::-webkit-scrollbar-button {
   position: fixed;
   bottom: 10%;
   right: 2%;
+    z-index: 999;
 }
 
 .widget:hover{
